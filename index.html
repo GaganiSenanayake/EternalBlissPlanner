@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login / Register / Forgot Password Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <!-- Login Form -->
+        <form id="loginForm" action="homepage.html" method="POST" class="form-section active">
+            <h2>Login</h2>
+            
+            <fieldset>
+                <div class="input-box">
+                    <label for="username">
+                        <span aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000">
+                                <path d="M480-480q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47ZM160-160v-112q0-34 17.5-62.5T224-378q62-31 126-46.5T480-440q66 0 130 15.5T736-378q29 15 46.5 43.5T800-272v112H160Z"/>
+                            </svg>
+                        </span>
+                    </label>
+                    <input type="text" id="username" name="username" placeholder="Username" required>
+                </div>
+
+                <div class="input-box">
+                    <label for="password">
+                        <span aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000">
+                                <path d="M240-80q-33 0-56.5-23.5T160-160v-400q0-33 23.5-56.5T240-640h40v-80q0-83 58.5-141.5T480-920q83 0 141.5 58.5T680-720v80h40q33 0 56.5 23.5T800-560v400q0 33-23.5 56.5T720-80H240Zm240-200q33 0 56.5-23.5T560-360q0-33-23.5-56.5T480-440q-33 0-56.5 23.5T400-360q0 33 23.5 56.5T480-280ZM360-640h240v-80q0-50-35-85t-85-35q-50 0-85 35t-35 85v80Z"/>
+                            </svg>
+                        </span>
+                    </label>
+                    <input type="password" id="password" name="password" placeholder="Password" required>
+                </div>
+            </fieldset>
+
+            <div class="remember-forget">
+                <label>
+                    <input type="checkbox" name="remember"> Remember me
+                </label>
+                <a href="#" onclick="toggleForm('forgot')">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="btn">Login</button>
+
+            <div class="toggle-link">
+                <p>Don't have an account? <a href="#" onclick="toggleForm('register')">Register</a></p>
+            </div>
+        </form>
+
+        <!-- Register Form -->
+        <form id="registerForm" action="homepage.html" method="POST" class="form-section">
+            <h2>Register</h2>
+            
+            <fieldset>
+                <div class="input-box">
+                    <label for="reg-username">
+                        <span aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000">
+                                <path d="M480-480q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47ZM160-160v-112q0-34 17.5-62.5T224-378q62-31 126-46.5T480-440q66 0 130 15.5T736-378q29 15 46.5 43.5T800-272v112H160Z"/>
+                            </svg>
+                        </span>
+                    </label>
+                    <input type="text" id="reg-username" name="username" placeholder="Username" required>
+                </div>
+
+                <div class="input-box">
+                    <label for="reg-email">
+                        <span aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000">
+                                <path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T820-160H160Zm320-280 280-140v-220L480-440 200-600v220l280 140ZM480-440v-220-220 220 220ZM200-600v220-220 0Z"/>
+                            </svg>
+                        </span>
+                    </label>
+                    <input type="email" id="reg-email" name="email" placeholder="Email" required>
+                </div>
+
+                <div class="input-box">
+                    <label for="reg-password">
+                        <span aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000">
+                                <path d="M240-80q-33 0-56.5-23.5T160-160v-400q0-33 23.5-56.5T240-640h40v-80q0-83 58.5-141.5T480-920q83 0 141.5 58.5T680-720v80h40q33 0 56.5 23.5T800-560v400q0 33-23.5 56.5T720-80H240Zm240-200q33 0 56.5-23.5T560-360q0-33-23.5-56.5T480-440q-33 0-56.5 23.5T400-360q0 33 23.5 56.5T480-280ZM360-640h240v-80q0-50-35-85t-85-35q-50 0-85 35t-35 85v80Z"/>
+                            </svg>
+                        </span>
+                    </label>
+                    <input type="password" id="reg-password" name="password" placeholder="Password" required>
+                </div>
+
+                <div class="input-box">
+                    <label for="reg-confirm-password">
+                        <span aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000">
+                                <path d="M240-80q-33 0-56.5-23.5T160-160v-400q0-33 23.5-56.5T240-640h40v-80q0-83 58.5-141.5T480-920q83 0 141.5 58.5T680-720v80h40q33 0 56.5 23.5T800-560v400q0 33-23.5 56.5T720-80H240Zm240-200q33 0 56.5-23.5T560-360q0-33-23.5-56.5T480-440q-33 0-56.5 23.5T400-360q0 33 23.5 56.5T480-280ZM360-640h240v-80q0-50-35-85t-85-35q-50 0-85 35t-35 85v80Z"/>
+                            </svg>
+                        </span>
+                    </label>
+                    <input type="password" id="reg-confirm-password" name="confirm-password" placeholder="Confirm Password" required>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="btn">Register</button>
+
+            <div class="toggle-link">
+                <p>Already have an account? <a href="#" onclick="toggleForm('login')">Login</a></p>
+            </div>
+        </form>
+
+        <!-- Forgot Password Form -->
+        <form id="forgotForm" action="#" method="POST" class="form-section">
+            <h2>Forgot Password?</h2>
+            <p style="text-align: center; color: #666; margin-bottom: 1rem;">Enter your email to receive a reset link.</p>
+            
+            <fieldset>
+                <div class="input-box">
+                    <label for="forgot-email">
+                        <span aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000">
+                                <path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T820-160H160Zm320-280 280-140v-220L480-440 200-600v220l280 140ZM480-440v-220-220 220 220ZM200-600v220-220 0Z"/>
+                            </svg>
+                        </span>
+                    </label>
+                    <input type="email" id="forgot-email" name="email" placeholder="Enter your email" required>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="btn">Send Reset Link</button>
+
+            <div class="toggle-link">
+                <p><a href="#" onclick="toggleForm('login')">Back to Login</a></p>
+            </div>
+        </form>
+    </div>
+
+    <!-- <script>
+        function toggleForm(formType) {
+            // Hide all forms
+            const forms = ['loginForm', 'registerForm', 'forgotForm'];
+            forms.forEach(id => {
+                document.getElementById(id).classList.remove('active');
+            });
+            
+            // Show the selected form
+            if (formType === 'register') {
+                document.getElementById('registerForm').classList.add('active');
+            } else if (formType === 'forgot') {
+                document.getElementById('forgotForm').classList.add('active');
+            } else {
+                document.getElementById('loginForm').classList.add('active');
+            }
+        }
+
+        // Basic form submission handlers (extend as needed, e.g., with AJAX)
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Login submitted! (Replace with your backend logic)');
+            // Example: const formData = new FormData(this); fetch('/login', { method: 'POST', body: formData });
+        });
+
+        document.getElementById('registerForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const password = document.getElementById('reg-password').value;
+            const confirmPassword = document.getElementById('reg-confirm-password').value;
+            if (password !== confirmPassword) {
+                alert('Passwords do not match!');
+                return;
+            }
+            alert('Register submitted! (Replace with your backend logic)');
+            // Example: const formData = new FormData(this); fetch('/register', { method: 'POST', body: formData });
+        });
+
+        document.getElementById('forgotForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = document.getElementById('forgot-email').value;
+            if (!email) {
+                alert('Please enter your email!');
+                return;
+            }
+            alert('Reset link sent to ' + email + '! (Replace with your backend logic to send email)');
+            // Example: const formData = new FormData(this); fetch('/forgot-password', { method: 'POST', body: formData });
+            // After success, you could toggle back to login: toggleForm('login');
+        });
+    </script> -->
+
+
+        <script>
+        function toggleForm(formType) {
+            const forms = ['loginForm', 'registerForm', 'forgotForm'];
+            forms.forEach(id => document.getElementById(id).classList.remove('active'));
+            
+            if (formType === 'register') {
+                document.getElementById('registerForm').classList.add('active');
+            } else if (formType === 'forgot') {
+                document.getElementById('forgotForm').classList.add('active');
+            } else {
+                document.getElementById('loginForm').classList.add('active');
+            }
+            // Clear errors when toggling
+            document.querySelectorAll('.error').forEach(el => el.style.display = 'none');
+        }
+        // Helper function for validation errors
+        function showError(id, message) {
+            const errorEl = document.getElementById(id);
+            errorEl.textContent = message;
+            errorEl.style.display = 'block';
+        }
+        // Email validation helper
+        function isValidEmail(email) {
+            return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        }
+
+        </script>
+
+</body>
+</html>

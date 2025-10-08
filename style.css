@@ -1,0 +1,147 @@
+body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .wrapper {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 400px;
+        }
+        .input-box {
+            position: relative;
+            margin-bottom: 1rem;
+        }
+        .input-box input {
+            width: 100%;
+            padding: 0.75rem 1rem 0.75rem 2.5rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        .input-box label svg {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #666;
+        }
+        .btn {
+            width: 100%;
+            padding: 0.75rem;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        .btn:hover {
+            background: #0056b3;
+        }
+        .toggle-link {
+            text-align: center;
+            margin-top: 1rem;
+        }
+        .form-section {
+            display: none;
+            transition: opacity 0.3s ease;
+        }
+        .form-section.active {
+            display: block;
+        }
+        .remember-forget {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 1.5rem;
+            color: #333;
+        }
+
+
+
+
+
+/*css*/
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f8f8f8; /* Light background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Make body at least viewport height */
+}
+
+.category-grid {
+    display: grid;
+    /* This creates a responsive grid: */
+    /* It will try to fit as many columns as possible (minmax(150px, 1fr)) */
+    /* between a minimum width of 150px and an equal fraction of available space. */
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 30px; /* Space between grid items */
+    max-width: 1200px; /* Limit the overall width */
+    width: 100%; /* Take full width up to max-width */
+    padding: 20px; /* Padding inside the grid container */
+}
+
+.category-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    text-decoration: none; /* Remove underline from links */
+    color: #333; /* Default text color */
+    transition: transform 0.2s ease-in-out; /* Smooth hover effect */
+}
+
+.category-item:hover {
+    transform: translateY(-5px); /* Lift effect on hover */
+    color: #007bff; /* Change text color on hover */
+}
+
+.category-icon {
+    width: 120px; /* Size of the circular background */
+    height: 120px;
+    border-radius: 50%; /* Makes it a circle */
+    background-color: #e0e0e0; /* Light gray background for icons */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px; /* Space between icon and text */
+    overflow: hidden; /* Ensures image stays within circle */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); /* Subtle shadow */
+}
+
+.category-icon img {
+    max-width: 100%; /* Adjust image size within the circle */
+    max-height: 100%;
+    border-radius: 50px; /* If your image is square, this makes it circular too */
+    object-fit: contain; /* Ensures the image fits without cropping badly */
+}
+
+h3 {
+    margin: 0; /* Remove default margin from h3 */
+    font-size: 1.1em;
+    font-weight: 600;
+}
+       
